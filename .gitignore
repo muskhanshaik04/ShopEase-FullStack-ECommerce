@@ -20,3 +20,5 @@ frontend/dist/
 .vscode/
 .DS_Store
 Thumbs.db
+
+backend/config/settings_backup.py
