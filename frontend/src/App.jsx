@@ -1,9 +1,11 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000/api/products/";
-const AUTH_URL = "http://127.0.0.1:8000/api/accounts/";
-const CART_URL = "http://127.0.0.1:8000/api/cart/";
+const API_URL =
+  "https://shopease-fullstack-ecommerce.onrender.com/api/products/";
+const AUTH_URL =
+  "https://shopease-fullstack-ecommerce.onrender.com/api/accounts/";
+const CART_URL = "https://shopease-fullstack-ecommerce.onrender.com/api/cart/";
 
 function App() {
   // Products from Django
